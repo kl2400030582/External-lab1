@@ -10,7 +10,11 @@ export default defineConfig([
     files: ['**/*.{js,jsx}'],
     extends: [
       js.configs.recommended,
+<<<<<<< HEAD
       reactHooks.configs.flat.recommended,
+=======
+      reactHooks.configs['recommended-latest'],
+>>>>>>> 74ff39f289e8f96fb0827d7418ec8d0e2f9d886b
       reactRefresh.configs.vite,
     ],
     languageOptions: {
